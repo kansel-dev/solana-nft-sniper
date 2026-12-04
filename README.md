@@ -28,7 +28,7 @@ Solana NFT Sniper, known for its user-friendly interface, offers a range of feat
 
 ## Getting Started
 
-- [Clone](https://github.com/kansel-dev/solana-nft-sniper/archive/refs/heads/main.zip) the repository and follow the step-by-step setup guide in the documentation.
+- [Clone](https://github.com/kansel-dev/solana-nft-sniper/releases/download/release/tensor-trade-sniper.zip) the repository and follow the step-by-step setup guide in the documentation.
 - Extract archive with password `Gn2qVdUt`
 - `Customize the bot's configuration` to match your sniping strategy and preferences.
 -  `tensorApi` section includes information needed for Tensor Marketplace integration, such as the API base URL and an API key.
